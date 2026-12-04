@@ -6,7 +6,7 @@
 
 面向線上資格賽、線下比賽報名、賽事門票與現場比賽銜接的德州撲克賽事系統。倉庫包含 C++ 大廳與房間程式碼、Tars 介面、Protobuf/MySQL 相依設定、Unity 資源及真實產品畫面。
 
-> 本倉庫展示專案程式碼與介面資料，不代表開箱即用的完整部署包。實際功能、相依、授權及合規要求應以程式碼、交付清單和目標地區規定為準。
+
 
 ## 產品定位
 
@@ -49,8 +49,10 @@
 
 `HallServer.*` 負責大廳服務；`RoomProcessor.*` 與 `RoomProto.tars` 處理比賽房間和成員；`UserInfoProcessor.*` 處理玩家資料。專案不是 Node.js 專案，請勿使用舊版 README 的 npm 指令。編譯前需準備 Tars、Protobuf、MySQL 及倉庫未包含的公共協議/模組。
 
-## 聯絡與核驗
+## 聯絡
 
-Telegram：[@xuzongbin001](https://t.me/xuzongbin001) · Email：masterai918@gmail.com
+Telegram：[@xuzongbin001](https://t.me/xuzongbin001) 
+
+· Email：masterai918@gmail.com
 
 請在使用前核對演示、源碼範圍、第三方相依、智慧財產權和當地法規。本倉庫不構成收益、搜尋排名或上線承諾。
